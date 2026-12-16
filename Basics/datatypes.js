@@ -92,6 +92,23 @@ let gameCounter=100
 gameCounter++
 console.log(gameCounter);
 
+//****************Memory Working of JavaScript**************** */
+//Stack(Primitive) var declared ka copy milta ha and Heap(non premitive) we get reference of original value
+let myname="Shivangi";
+let hhhsxh=myname;
+console.log(hhhsxh);
+
+let userone={
+   email:"guptasjjj",
+   phone:28329833,
+} 
+let usertwo=userone
+usertwo.email="sgxyshdu";
+console.log(usertwo.email);
+
+
+
+
 
 
 
