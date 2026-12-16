@@ -17,3 +17,65 @@ let islogged=true
 //OBJECTS
 console.log(typeof age);
 console.log(typeof null);//objects
+
+
+
+//Conversion of datatyoes
+let score=undefined // put different scores false trues string int null
+console.log(typeof score);
+console.log(typeof(score));
+let valueInNumber=Number(score)
+console.log(typeof valueInNumber);
+console.log(valueInNumber);
+// conversion based output "33"=>33
+//"33abc"=>NaN not a number
+//True=>1; False=>0
+
+let isloggedIn= 0
+let booleanisloggedIn= Boolean(isloggedIn);
+console.log(booleanisloggedIn);
+//1=> true ; 0=>false
+//""=>false    
+//"shiv"=>true
+
+let sum=33
+let stringsum=String(sum)
+console.log(stringsum);
+console.log(typeof stringsum);
+//***********OPERATIONS*********************** */
+let value=3
+let negValue=-value
+console.log(negValue);
+
+console.log(2+2);
+console.log(2^2);
+
+console.log(2%2);
+
+console.log(2-2);
+
+console.log(2/2);
+
+let str1="Hello"
+let str2="Shivi"
+let str3=str1 + str2
+console.log(str1+" " +str2);
+console.log(1+"2");//op = 12
+console.log("1"+2);//op=12
+console.log("1"+"2");//12
+console.log("1"+2+2);//122
+console.log(1+2+"3");//33
+console.log(+true);
+let num1,num2,num3
+num1 = num2 = num3 = 2 + 2//code readibility not good
+let gameCounter=100
+gameCounter++
+console.log(gameCounter);
+
+
+
+
+
+
+
+
