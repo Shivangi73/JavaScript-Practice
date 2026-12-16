@@ -12,11 +12,31 @@ let islogged=true
 // Undefined=> variable declared value not asssigned
 //symbol=> used for react when making components to identify them for the uniqueness
 
+//2 types of datatypes - Primitive and Non primitive
+// primitive=7- String, Boolean,BigInt,Symbol,number,null, Undefined
+//non primite or reference Type- Arrays,Objects,Functions
 
+
+//javaScript is Dynamically Typed language
 
 //OBJECTS
 console.log(typeof age);
 console.log(typeof null);//objects
+
+//arrays
+const heros=["spiderman","ironman","hulk"]
+//objects
+let myoBJ={
+   name:"shivi",
+   age:22,
+}
+
+//functions
+const myfunction=function(){
+console.log("hello");
+}
+
+
 
 
 
