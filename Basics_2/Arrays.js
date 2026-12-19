@@ -39,6 +39,37 @@ console.log("B ",myarray);
 const new2=myarray.splice(1,3)
 console.log(new2);
 
+//part 2
+const marvelHeros=["Thor","IronMan","HULK"]
+const dc=["Flash","Batman","flash"]
+
+//marvelHeros.push(dc)
+//console.log(marvelHeros);
+
+const allhero=marvelHeros.concat(dc)
+console.log(allhero);
+
+//spread method
+const newhero=[...marvelHeros,...dc]
+console.log(newhero);
+
+const mcu=[1,2,3,[4,5,6],7,[8,0,[4]]]
+const realmcu=mcu.flat(Infinity)
+console.log(realmcu);
+
+console.log(Array.isArray("fggghyghju"))
+console.log(Array.from("gvhhn"));
+//for interviews
+console.log(Array.from({name: "ghjuhh"}));//returns empty array
+
+
+let scores=100
+let scores2=200
+let scores3=667
+console.log(Array.of(scores,scores2,scores3));//array bna dega
+
+
+
 
 
 
