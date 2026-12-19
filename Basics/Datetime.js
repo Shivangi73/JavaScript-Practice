@@ -16,7 +16,7 @@ console.log(mycreateddate.getTime());//milliseconds value
 
 console.log(Math.floor(Date.now()/1000));//for seconds
 
-console.log(myDate.getHours);//many methods availablr
+console.log(myDate.getHours);//many methods available
 
 myDate.toLocaleDateString('default',{
     weekday:"long",
