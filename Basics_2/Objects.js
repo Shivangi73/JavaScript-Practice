@@ -83,3 +83,20 @@ console.log();
 console.log(Object.keys(b));
 console.log(Object.values(b));
 
+//DESTRUCTURING
+const course = {
+    name:"js",
+    price: "99"
+}
+course.price
+//other method to extract value
+const {price}=course
+console.log(price);
+
+
+//for website in react it has props 
+//const navbar=((company))=>{
+
+//}
+//navbar(company="shivangi")
+
