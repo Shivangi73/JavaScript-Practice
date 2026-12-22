@@ -29,3 +29,15 @@ if(score>100){
 }
 
 
+const userLog=true
+const debitcard=true
+const money=false
+if(userLog && debitcard ){
+    console.log("You can shop");
+    
+}
+if(money||debitcard){
+    console.log("dsgh");
+    
+}
+
