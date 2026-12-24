@@ -17,7 +17,33 @@ console.log(map);
 for (const [key,value] of map) {
 
     console.log(key , value);
-    
-    
-}
+    }
 
+    //for objects for of loop doesnot works we use for in loop
+
+    const myobject={
+        js:"javascript",
+        c:"c language"
+    }
+    for (const key in myobject) {
+        console.log(key);
+        
+    }
+
+    //for each loop
+const studentname=["gffg","vgg","tftf"]
+//higher order fun
+studentname.forEach( function (item) {
+    console.log(item);
+    
+})
+
+//other variation as arrow fun
+studentname.forEach((val)=>{
+    console.log(val);
+    
+})
+studentname.forEach((val,index,arr)=>{
+    console.log(val,index,arr);
+    
+})
