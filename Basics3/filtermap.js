@@ -11,3 +11,14 @@ num.forEach( (n)=>{
 })
 console.log(NOnew);
 
+//using filter in a real data
+const books=[
+    {title:'Book One', genre:'Fiction',published:1981},
+    {title:'harry potter',genre:'love',published:5789},
+    {title:'spiderman',genre:'adventure',published:7089},
+    {title:'superman',genre:'heroes',published:2000}
+];
+let userbooks=books.filter( (bk)=>bk.genre==='love')
+userbooks=books.filter( (bk)=>{
+    return bk.published>=2000 && bk.genre==='love'})
+console.log(userbooks);
