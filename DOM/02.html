@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM</title>
+
+</head>
+<body style="background-color: #212121;color:#fff;">
+    <div class="parent">
+        <div class="day">Monday</div>
+        <div class="day">Tuesday</div>
+        <div class="day">Wednesday</div>
+        <div class="day">Thursday</div>
+        <div class="day">Friday</div>
+    </div>
+</body>
+<script>
+  const parent =  document.querySelector('.parent')
+  console.log(parent);//in inspect
+  console.log(parent.children);//parent k andr childs kliy
+  console.log(parent.children[1]);//parent k andr childs kliy
+  console.log(parent.children[1].innerHTML);//parent k andr childs kliy
+ 
+  //as loop
+  for (let i = 0; i <parent.children.length; i++) {
+    console.log(parent.children[i].innerHTML);
+}//sari values traverse hojygii
+
+parent.children[1].style.color="orange"//1 ka chid orange hoga
+console.log(parent.firstElementChild);//first child
+
+//child to parent
+const dayone=document.querySelector('.day')
+console.log(dayone);
+console.log(dayone.parentElement);
+console.log(dayone.nextElementSibling);
+
+console.log("NODES: ",parent.childNodes);//cpmplex tree structure
+
+
+
+
+
+
+
+</script>
+</html>
