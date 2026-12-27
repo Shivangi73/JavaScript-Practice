@@ -1,0 +1,100 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Navigation bar */
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    padding: 10px;
+    background-color: #e8e8e8;
+    border-bottom: 1px solid #aaa;
+}
+
+nav a {
+    display: inline-block;
+    padding: 8px 12px;
+    min-width: 145px;
+    text-align: center;
+    text-decoration: none;
+    color: black;
+    border: 2px solid #555;
+    border-radius: 4px;
+}
+
+nav a[aria-current="page"] {
+    background-color: #d0d0d0;
+}
+
+/* BMI Calculator container */
+.container {
+    width: 100%;
+    min-height: 100vh;
+    background-color: #797978;
+    padding: 25px 30px;
+    margin-top: 15px;
+}
+
+/* Heading */
+h1 {
+    font-size: 26px;
+    padding-left: 15px;
+    margin-bottom: 40px;
+}
+
+/* Input fields */
+#Height, #weight {
+    width: 150px;
+    height: 28px;
+    margin-top: 5px;
+    border: 1px solid #aaa;
+}
+
+form > p {
+    margin-bottom: 40px;
+}
+
+/* Calculate button */
+button {
+    width: 150px;
+    height: 35px;
+    margin-left: 90px;
+    background-color: white;
+    border: 2px solid #212121;
+    border-radius: 8px;
+    font-size: 23px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #e0e0e0;
+}
+
+/* BMI result */
+#results {
+    font-size: 30px;
+    margin-left: 75px;
+    margin-top: 20px;
+    color: white;
+}
+
+/* BMI Weight Guide */
+#weight-guide {
+    margin-left: 75px;
+    margin-top: 25px;
+}
+
+#weight-guide h3 {
+    font-size: 20px;
+}
+
+#weight-guide p {
+    font-size: 16px;
+}
