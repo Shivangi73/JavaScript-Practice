@@ -1,0 +1,43 @@
+body {
+    margin: 0;
+    background-color: #212121;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    background-color: #eeeeee;
+    padding: 10px;
+}
+
+nav a {
+    text-decoration: none;
+    color: black;
+    border: 1px solid black;
+    border-radius: 4px;
+    padding: 10px 25px;
+    min-width: 100px;
+    text-align: center;
+}
+
+nav a:first-child {
+    background-color: #d3d3d3;
+}
+
+h1 {
+    font-size: 28px;
+    margin: 20px 10px;
+}
+
+button {
+    padding: 5px 10px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+#start {
+    margin-left: 10px;
+}
