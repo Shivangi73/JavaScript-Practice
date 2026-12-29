@@ -1,2 +1,30 @@
-//ASYNC CODE
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Projects</title>
+</head>
+<body>
+    <h1>Chai or Code</h1>
+    <button id="stop"> Stop</button>
+</body>
+<script>
+    //setTimeout() = method hai jo APi ko call bhi krata hai
+const sayMyName=function(){
+    console.log("Shivangi");
+}
+const changeText=function(){
+    document.querySelector('h1').innerHTML="good human"}
 
+    const changeMe=setTimeout(changeText,2000)
+  document.querySelector('#stop').addEventListener('click',function(){
+    clearTimeout(changeMe)
+    console.log("STOPPED");
+    
+  })
+    //clearTimeout(changeMe)//it needs refernece konse wale seettime ko hatana hain
+//button pr lgao ise
+
+</script>
+</html>
