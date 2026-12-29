@@ -1,0 +1,93 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Events</title>
+</head>
+<body style="background-color: #212121;color: azure;">
+    <h2>Amazing images</h2>
+    <div>
+        <ul id="images">
+
+            <li>
+                <img width="200" id="dog"
+                src="https://cdn.mos.cms.futurecdn.net/ASHH5bDmsp6wnK6mEfZdcU.jpg"
+                alt="dog">
+            </li>
+
+            <li>
+                <img width="200" id="bird"
+                src="https://upload.wikimedia.org/wikipedia/commons/3/3e/Kleiber_Flug.jpg"
+                alt="bird">
+            </li>
+
+            <li>
+                <img width="200" id="lion"
+                src="https://cms.londonzoo.org/sites/default/files/styles/responsive/public/1920/2240/1/2025-01/Arya-lion.jpg.webp"
+                alt="lion">
+            </li>
+
+          <li>
+    <img width="200" id="rabbit"
+    src="https://images.unsplash.com/photo-1585110396000-c9ffd4e4b308?w=400"
+    alt="rabbit">
+</li>
+
+            <li>
+                <a href="https://google.com" id="google">Google</a>
+            </li>
+
+        </ul>
+    </div>
+</body>
+<script>
+    document.getElementById('dog').addEventListener('click',function(e){
+        console.log(e);
+        
+    },false)
+    //events= type, timestamp,target,to element,defaultprevented,currenttarget,srcelement,clientx,clienty,screenx,screeny
+//altkey,ctrlkey,shiftkey,keycode
+
+//event propagation=false or true
+//event bubbling=false
+//event capturing
+   document.getElementById('images').addEventListener('click',function(e){
+        console.log("clicked inside imge");
+        
+    },false)
+    //phle ky click hoga 
+    document.getElementById('dog').addEventListener('click',function(e){
+        console.log("dog clicked");
+        e.stopPropagation()//inner element outer elmnt alg ojy
+        
+    },false)
+//bubbling m inside to outside hota h  print
+   //document.getElementById('dog').addEventListener('click',function(e){
+     //   console.log("hhhhhhhhhhhh");
+        
+    //},true)//top to bottom
+   document.getElementById('google').addEventListener('click',function(e){
+    console.log("google click");
+      
+    e.preventDefault()
+        
+    },false)
+
+
+    //eg=jitne b li h click krne p imge gyb ho
+    document.querySelector('#images').addEventListener('click',function(e){
+        console.log(e.target.tagName);
+        if(e.target.tagName==='IMG'){
+            console.log(e.target.id);
+             let removeit=e.target.parentNode
+        removeit.remove()
+
+        }
+       
+       
+    })
+
+</script>
+</html>
