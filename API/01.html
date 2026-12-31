@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <style>
+        body {
+            background-color: #212121;
+            color: white;
+            text-align: center;
+        }
+
+        button {
+            padding: 10px 20px;
+            cursor: pointer;
+            margin: 20px;
+        }
+
+        #card {
+            background-color: #333;
+            width: 250px;
+            padding: 20px;
+            margin: auto;
+            border-radius: 15px;
+            display: none;
+        }
+
+        img {
+            width: 150px;
+            border-radius: 50%;
+        }
+    </style>
+</head>
+<body style="background-color: #212121; color: #fff;">
+    
+    <button id="btn" disabled>Show Profile</button>
+
+    <div id="card">
+        <img id="photo">
+        <h2 id="name"></h2>
+        <p id="followers"></p>
+    </div>
+    
+</body>
+//state change hote hi ye fun execute hoga
+//continuously chijoon ko monitor krti hain
+//use this ki usi context ki baat kar rahe hain
+//agr dekhna hai ki hitesh ke followers kitne bh
+//response always string ke form me ata h usko object me convert karna hoga 
+//use Json.parse to convert
+
+//console.log=debugging tool h browser ka dev tool h runtime m milta h
+//js runtime env k wjhse chlta h jeese nodejs
+//v8 engine is c++lg written  console log bhi yhi availble hota h
+    <script>
+        const requestUrl = 'https://api.github.com/users/hiteshchoudhary';
+
+        const xhr = new XMLHttpRequest();
+        xhr.open('GET', requestUrl);
+
+        xhr.onreadystatechange = function() {
+
+            if (xhr.readyState === 4 && xhr.status === 200) {
+
+                const data = JSON.parse(this.responseText);
+
+                console.log(data.avatar_url);
+                console.log(data.followers);
+
+                const btn = document.querySelector('#btn');
+
+                btn.disabled = false;
+
+                btn.addEventListener('click', function() {
+
+                    document.querySelector('#photo').src = data.avatar_url;
+
+                    document.querySelector('#name').innerHTML = data.name;
+
+                    document.querySelector('#followers').innerHTML =
+                        `Followers: ${data.followers}`;
+
+                    document.querySelector('#card').style.display = 'block';
+
+                });
+            }
+        }
+
+        xhr.send();
+    </script>
+</html>
